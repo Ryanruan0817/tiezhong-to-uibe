@@ -9,6 +9,7 @@
   <script>document.documentElement.classList.add('js');</script>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231D4E9E'/%3E%3Cpath d='M32 16 10 26l22 10 22-10z' fill='%23fff'/%3E%3Cpath d='M20 33v12c0 4 6 7 12 7s12-3 12-7V33l-12 5.5z' fill='%23fff' opacity='.92'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="preload" as="image" href="assets/img/hero-1600.webp" imagesrcset="assets/img/hero-800.webp 800w, assets/img/hero-1600.webp 1600w" imagesizes="100vw" type="image/webp">
 </head>
 <body>
   <a class="skip-link" href="#main">跳到正文</a>
@@ -42,7 +43,9 @@
 
     <!-- ======================= Hero ======================= -->
     <section class="hero" id="home">
-      <div class="hero-bg" role="img" aria-label="对外经济贸易大学校园俯瞰：操场、绿树与城市天际线"></div>
+      <div class="hero-bg" role="img" aria-label="对外经济贸易大学校园俯瞰：操场、绿树与城市天际线">
+        <img src="assets/img/hero-1600.webp" srcset="assets/img/hero-800.webp 800w, assets/img/hero-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="" fetchpriority="high" decoding="async">
+      </div>
       <div class="hero-overlay"></div>
       <div class="hero-grid" aria-hidden="true"></div>
       <div class="container hero-inner">
@@ -105,7 +108,7 @@
           </div>
         </div>
         <figure class="story-figure reveal">
-          <img src="assets/img/wall.webp" alt="对外经济贸易大学“贸大墙”，墙上写着“在贸大遇见你，是我今生最美丽的风景”" width="1400" height="788" loading="lazy" decoding="async">
+          <img src="assets/img/wall.webp" alt="对外经济贸易大学“贸大墙”，墙上写着“在贸大遇见你，是我今生最美丽的风景”" width="800" height="450" loading="lazy" decoding="async">
           <figcaption>“在贸大遇见你，是我今生最美丽的风景。”</figcaption>
         </figure>
       </div>
@@ -241,31 +244,31 @@
 
         <div class="gallery">
           <figure class="gallery-item gallery-wide reveal">
-            <img src="assets/img/library.webp" alt="对外经济贸易大学图书馆外景，蓝天下的米色大楼" width="1400" height="933" loading="lazy" decoding="async">
+            <img src="assets/img/library.webp" alt="对外经济贸易大学图书馆外景，蓝天下的米色大楼" width="800" height="533" loading="lazy" decoding="async">
             <figcaption><span class="gallery-title">图书馆</span><span class="gallery-sub">看书、自习、赶 due 的地方</span></figcaption>
           </figure>
           <figure class="gallery-item reveal">
-            <img src="assets/img/chengxin.webp" alt="对外经济贸易大学诚信楼外景" width="1400" height="933" loading="lazy" decoding="async">
+            <img src="assets/img/chengxin.webp" alt="对外经济贸易大学诚信楼外景" width="800" height="533" loading="lazy" decoding="async">
             <figcaption><span class="gallery-title">诚信楼</span><span class="gallery-sub">教学楼之一，也是校训里的两个字</span></figcaption>
           </figure>
           <figure class="gallery-item reveal">
-            <img src="assets/img/lake.webp" alt="对外经济贸易大学眼镜湖与湖边的柳树和小桥" width="1400" height="788" loading="lazy" decoding="async">
+            <img src="assets/img/lake.webp" alt="对外经济贸易大学眼镜湖与湖边的柳树和小桥" width="800" height="450" loading="lazy" decoding="async">
             <figcaption><span class="gallery-title">眼镜湖 · 情人坡</span><span class="gallery-sub">有湖、有桥、有草坪</span></figcaption>
           </figure>
           <figure class="gallery-item reveal">
-            <img src="assets/img/huizhong.webp" alt="对外经济贸易大学惠中大道，阳光穿过行道树" width="1400" height="827" loading="lazy" decoding="async">
+            <img src="assets/img/huizhong.webp" alt="对外经济贸易大学惠中大道，阳光穿过行道树" width="800" height="473" loading="lazy" decoding="async">
             <figcaption><span class="gallery-title">惠中大道</span><span class="gallery-sub">秋天最好看的一条路</span></figcaption>
           </figure>
           <figure class="gallery-item gallery-wide reveal">
-            <img src="assets/img/festival.webp" alt="对外经济贸易大学国际青年文化节上的各国学生合影拼图" width="1400" height="933" loading="lazy" decoding="async">
+            <img src="assets/img/festival.webp" alt="对外经济贸易大学国际青年文化节上的各国学生合影拼图" width="800" height="533" loading="lazy" decoding="async">
             <figcaption><span class="gallery-title">国际青年文化节</span><span class="gallery-sub">来自世界各地的同学</span></figcaption>
           </figure>
           <figure class="gallery-item reveal">
-            <img src="assets/img/qiusuo.webp" alt="对外经济贸易大学求索楼与楼前草坪" width="1350" height="761" loading="lazy" decoding="async">
+            <img src="assets/img/qiusuo.webp" alt="对外经济贸易大学求索楼与楼前草坪" width="800" height="451" loading="lazy" decoding="async">
             <figcaption><span class="gallery-title">求索楼</span><span class="gallery-sub">校训里的“求索”</span></figcaption>
           </figure>
           <figure class="gallery-item reveal">
-            <img src="assets/img/graduation.webp" alt="对外经济贸易大学 2026 年毕业典礼现场" width="1400" height="933" loading="lazy" decoding="async">
+            <img src="assets/img/graduation.webp" alt="对外经济贸易大学 2026 年毕业典礼现场" width="800" height="533" loading="lazy" decoding="async">
             <figcaption><span class="gallery-title">2026 年毕业典礼</span><span class="gallery-sub">有一天，你也会从这里毕业</span></figcaption>
           </figure>
         </div>
@@ -464,7 +467,7 @@
         </div>
         <div class="qr-card reveal">
           <div class="qr-frame">
-            <img src="assets/img/wechat-qr.png" alt="阮绍宸的微信二维码" width="656" height="656" loading="lazy" decoding="async">
+            <img src="assets/img/wechat-qr.png" alt="阮绍宸的微信二维码" width="420" height="420" loading="lazy" decoding="async">
           </div>
           <p class="qr-caption">微信扫一扫 · 备注“铁中 + 年级 + 姓名”</p>
           <p class="qr-tip">或搜索微信号：<strong>Ryanruan0817</strong></p>
@@ -507,7 +510,7 @@
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
   </button>
 
-  <script src="assets/js/content.js"></script>
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/content.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>
