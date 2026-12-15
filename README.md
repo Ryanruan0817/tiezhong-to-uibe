@@ -2,6 +2,8 @@
 
 写给沈阳铁路实验中学学弟学妹的对外经济贸易大学指南：学校介绍、培养特色、校园风光、毕业去向，以及 2026 年辽宁录取数据。
 
+**在线访问：<https://ryanruan0817.github.io/tiezhong-to-uibe/>**
+
 纯静态单页网站，无构建步骤、无外部框架依赖，直接打开 `index.html` 即可预览。
 
 ## 本地预览
@@ -44,4 +46,4 @@ assets/img/                校园图片（webp）与微信二维码
 
 ## 部署（GitHub Pages）
 
-仓库推送到 GitHub 后，在仓库 **Settings → Pages → Build and deployment** 中选择 **Deploy from a branch**，分支选 `main`、目录选 `/ (root)`，保存后等待约 1 分钟即可通过 `https://<用户名>.github.io/tiezhong-to-uibe/` 访问。
+仓库推送到 GitHub 后，在仓库 **Settings → Pages → Build and deployment** 中选择 **Deploy from a branch**，分支选 `main`、目录选 `/ (root)`，保存后等待约 1 分钟即可通过 <https://ryanruan0817.github.io/tiezhong-to-uibe/> 访问。
